@@ -4,6 +4,12 @@ All notable changes to DateDash will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.11.1] - 2026-12-13
+
+### Security
+
+- Updated `cross-spawn` from 7.0.6 to 7.1.2 to fix a Windows command-injection issue ([GHSA-w3gc-668g-rf8f](https://github.com/advisories/GHSA-w3gc-668g-rf8f), CVE-2026-137197). It is a transitive dependency of build and lint tooling (`eslint`, `foreground-child`), not app code, so the app was not exposed.
+
 ## [0.11.0] - 2026-02-17
 
 ### Added
